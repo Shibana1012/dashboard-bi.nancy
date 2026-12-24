@@ -394,9 +394,11 @@ function loadFilters() {
         const select = document.getElementById(id);
         const column = filters[id];
 
-        const values = [
-            ...new Set(rows.map(r => r[column]).filter(Boolean))
-        ].sort();
+       const values = [
+    ...new Set(
+        rows.map(r => String(r[column] || "").trim()).filter(v => v !== "")
+    )
+].sort();
 
         values.forEach(value => {
 
