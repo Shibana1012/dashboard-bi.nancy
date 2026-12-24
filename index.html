@@ -1,87 +1,90 @@
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+let rows = [];
+let charts = {};
 
-<title>Sales & Revenue Dashboard</title>
+Papa.parse("sales_revenue_dashboard_dataset.csv", {
+    download: true,
+    header: true,
+    dynamicTyping: true,
+    skipEmptyLines: true,
 
-<!-- Chart.js -->
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    transformHeader: function(header) {
+        return header.replace(/^\uFEFF/, "").trim();
+    },
 
-<!-- PapaParse CSV Reader -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    complete: function(results) {
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+        rows = results.data
+            .filter(r => r["Order ID"] && r["Product Name"])
+            .map(r => {
+                Object.keys(r).forEach(key => {
+                    if (typeof r[key] === "string") {
+                        r[key] = r[key].trim();
+                    }
+                });
+                return r;
+            });
+
+        console.log("Total records:", rows.length);
+        console.log("Products:", [...new Set(
+            rows.map(r => r["Product Name"])
+        )]);
+
+        loadFilters();
+        updateDashboard();
+    },
+
+    error: function(error) {
+        console.error("CSV Error:", error);
+        alert("Dataset loading failed. Check CSV file.");
+    }
+});
+
+function getFilteredData() {
+
+    const selectedRegion =
+        document.getElementById("region").value;
+
+    const selectedProduct =
+        document.getElementById("product").value;
+
+    const selectedCategory =
+        document.getElementById("category").value;
+
+    const selectedChannel =
+        document.getElementById("channel").value;
+
+    const fromDate =
+        document.getElementById("from").value;
+
+    const toDate =
+        document.getElementById("to").value;
+
+    return rows.filter(r => {
+
+        return (
+            (!selectedRegion ||
+                r["Region"] === selectedRegion) &&
+
+            (!selectedProduct ||
+                r["Product Name"] === selectedProduct) &&
+
+            (!selectedCategory ||
+                r["Category"] === selectedCategory) &&
+
+            (!selectedChannel ||
+                r["Sales Channel"] === selectedChannel) &&
+
+            (!fromDate || r["Date"] >= fromDate) &&
+            (!toDate || r["Date"] <= toDate)
+        );
+
+    });
 }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #17233c;
-}
 
-.container {
-    max-width: 1400px;
-    margin: auto;
-    padding: 30px;
-}
 
-header {
-    margin-bottom: 25px;
-}
 
-header h1 {
-    font-size: 30px;
-    margin-bottom: 8px;
-}
-
-header p {
-    color: #718096;
-}
-
-/* FILTER SECTION */
-
-.filters {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-    background: white;
-    padding: 20px;
-    border-radius: 12px;
-    margin-bottom: 25px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-}
-
-.filter label {
-    display: block;
-    font-size: 13px;
-    font-weight: bold;
-    margin-bottom: 8px;
-}
-
-select, input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #dce3ef;
-    border-radius: 8px;
-    outline: none;
-}
-
-button {
-    background: #172f68;
-    color: white;
-    border: none;
-    padding: 12px 20px;
-    border-radius: 8px;
-    cursor: pointer;
-    font-weight: bold;
-}
 
 /* KPI CARDS */
 
