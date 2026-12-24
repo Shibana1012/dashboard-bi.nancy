@@ -1,0 +1,181 @@
+Order ID,Date,Product Name,Category,Region,Sales Channel,Quantity,Unit Price (INR),Discount (%),Sales Revenue (INR),Total Cost (INR),Profit (INR)
+ORD-0001,2026-01-01,Laptop,Electronics,North,Online,1,52000,0,52000.0,39000,13000.0
+ORD-0051,2026-01-01,Laptop,Electronics,East,Distributor,11,52000,0,572000.0,429000,143000.0
+ORD-0151,2026-01-04,Laptop,Electronics,South,Retail Store,1,52000,10,46800.0,39000,7800.0
+ORD-0101,2026-01-04,Laptop,Electronics,Central,Distributor,6,52000,5,296400.0,234000,62400.0
+ORD-0052,2026-01-08,Printer,Electronics,Central,Distributor,1,8900,5,8455.0,6700,1755.0
+ORD-0002,2026-01-08,Printer,Electronics,East,Online,6,8900,0,53400.0,40200,13200.0
+ORD-0152,2026-01-11,Printer,Electronics,West,Retail Store,6,8900,10,48060.0,40200,7860.0
+ORD-0102,2026-01-11,Printer,Electronics,South,Distributor,11,8900,5,93005.0,73700,19305.0
+ORD-0053,2026-01-15,Keyboard,Accessories,South,Online,6,1450,5,8265.0,5400,2865.0
+ORD-0003,2026-01-15,Keyboard,Accessories,Central,Retail Store,11,1450,0,15950.0,9900,6050.0
+ORD-0153,2026-01-18,Keyboard,Accessories,North,Distributor,11,1450,10,14355.0,9900,4455.0
+ORD-0103,2026-01-18,Keyboard,Accessories,West,Online,1,1450,10,1305.0,900,405.0
+ORD-0054,2026-01-22,Tablet,Electronics,West,Online,11,18500,5,193325.0,154000,39325.0
+ORD-0004,2026-01-22,Tablet,Electronics,South,Retail Store,1,18500,5,17575.0,14000,3575.0
+ORD-0104,2026-01-25,Tablet,Electronics,North,Online,6,18500,10,99900.0,84000,15900.0
+ORD-0154,2026-01-28,Tablet,Electronics,East,Distributor,1,18500,15,15725.0,14000,1725.0
+ORD-0005,2026-01-29,USB Drive,Accessories,West,Distributor,6,650,5,3705.0,2100,1605.0
+ORD-0105,2026-02-01,USB Drive,Accessories,East,Retail Store,11,650,10,6435.0,3850,2585.0
+ORD-0055,2026-02-01,USB Drive,Accessories,North,Retail Store,1,650,10,585.0,350,235.0
+ORD-0155,2026-02-04,USB Drive,Accessories,North,Retail Store,6,650,15,3315.0,2100,1215.0
+ORD-0006,2026-02-05,Laptop,Electronics,North,Distributor,11,52000,5,543400.0,429000,114400.0
+ORD-0106,2026-02-08,Laptop,Electronics,North,Retail Store,1,52000,15,44200.0,39000,5200.0
+ORD-0056,2026-02-08,Laptop,Electronics,East,Distributor,6,52000,10,280800.0,234000,46800.0
+ORD-0156,2026-02-11,Laptop,Electronics,East,Retail Store,11,52000,15,486200.0,429000,57200.0
+ORD-0007,2026-02-12,Printer,Electronics,East,Online,1,8900,10,8010.0,6700,1310.0
+ORD-0107,2026-02-15,Printer,Electronics,East,Distributor,6,8900,15,45390.0,40200,5190.0
+ORD-0057,2026-02-15,Printer,Electronics,North,Online,11,8900,10,88110.0,73700,14410.0
+ORD-0157,2026-02-18,Printer,Electronics,Central,Distributor,1,8900,0,8900.0,6700,2200.0
+ORD-0008,2026-02-19,Keyboard,Accessories,North,Online,6,1450,10,7830.0,5400,2430.0
+ORD-0108,2026-02-22,Keyboard,Accessories,Central,Distributor,11,1450,15,13557.5,9900,3657.5
+ORD-0058,2026-02-22,Keyboard,Accessories,East,Online,1,1450,15,1232.5,900,332.5
+ORD-0158,2026-02-25,Keyboard,Accessories,South,Distributor,6,1450,0,8700.0,5400,3300.0
+ORD-0009,2026-02-26,Tablet,Electronics,East,Retail Store,11,18500,10,183150.0,154000,29150.0
+ORD-0059,2026-03-01,Tablet,Electronics,Central,Retail Store,6,18500,15,94350.0,84000,10350.0
+ORD-0109,2026-03-04,Tablet,Electronics,South,Online,1,18500,0,18500.0,14000,4500.0
+ORD-0159,2026-03-04,Tablet,Electronics,West,Online,11,18500,0,203500.0,154000,49500.0
+ORD-0060,2026-03-08,USB Drive,Accessories,South,Retail Store,11,650,15,6077.5,3850,2227.5
+ORD-0010,2026-03-08,USB Drive,Accessories,Central,Retail Store,1,650,15,552.5,350,202.5
+ORD-0110,2026-03-11,USB Drive,Accessories,West,Online,6,650,0,3900.0,2100,1800.0
+ORD-0160,2026-03-11,USB Drive,Accessories,North,Online,1,650,5,617.5,350,267.5
+ORD-0061,2026-03-15,Laptop,Electronics,West,Distributor,1,52000,0,52000.0,39000,13000.0
+ORD-0011,2026-03-15,Laptop,Electronics,South,Distributor,6,52000,15,265200.0,234000,31200.0
+ORD-0111,2026-03-18,Laptop,Electronics,North,Distributor,11,52000,0,572000.0,429000,143000.0
+ORD-0161,2026-03-18,Laptop,Electronics,East,Retail Store,6,52000,5,296400.0,234000,62400.0
+ORD-0012,2026-03-22,Printer,Electronics,West,Online,11,8900,15,83215.0,73700,9515.0
+ORD-0062,2026-03-22,Printer,Electronics,North,Distributor,6,8900,0,53400.0,40200,13200.0
+ORD-0162,2026-03-25,Printer,Electronics,North,Retail Store,11,8900,5,93005.0,73700,19305.0
+ORD-0112,2026-03-25,Printer,Electronics,East,Distributor,1,8900,5,8455.0,6700,1755.0
+ORD-0063,2026-03-29,Keyboard,Accessories,East,Online,11,1450,0,15950.0,9900,6050.0
+ORD-0013,2026-03-29,Keyboard,Accessories,North,Retail Store,1,1450,0,1450.0,900,550.0
+ORD-0113,2026-04-01,Keyboard,Accessories,North,Online,6,1450,5,8265.0,5400,2865.0
+ORD-0163,2026-04-04,Keyboard,Accessories,East,Distributor,1,1450,10,1305.0,900,405.0
+ORD-0014,2026-04-05,Tablet,Electronics,East,Retail Store,6,18500,0,111000.0,84000,27000.0
+ORD-0064,2026-04-08,Tablet,Electronics,North,Online,1,18500,5,17575.0,14000,3575.0
+ORD-0114,2026-04-08,Tablet,Electronics,East,Online,11,18500,5,193325.0,154000,39325.0
+ORD-0164,2026-04-11,Tablet,Electronics,Central,Distributor,6,18500,10,99900.0,84000,15900.0
+ORD-0015,2026-04-12,USB Drive,Accessories,North,Distributor,11,650,0,7150.0,3850,3300.0
+ORD-0065,2026-04-15,USB Drive,Accessories,East,Retail Store,6,650,5,3705.0,2100,1605.0
+ORD-0115,2026-04-15,USB Drive,Accessories,Central,Retail Store,1,650,10,585.0,350,235.0
+ORD-0165,2026-04-18,USB Drive,Accessories,South,Online,11,650,10,6435.0,3850,2585.0
+ORD-0016,2026-04-19,Laptop,Electronics,East,Distributor,1,52000,5,49400.0,39000,10400.0
+ORD-0066,2026-04-22,Laptop,Electronics,Central,Retail Store,11,52000,5,543400.0,429000,114400.0
+ORD-0116,2026-04-22,Laptop,Electronics,South,Retail Store,6,52000,10,280800.0,234000,46800.0
+ORD-0166,2026-04-25,Laptop,Electronics,West,Retail Store,1,52000,15,44200.0,39000,5200.0
+ORD-0017,2026-04-26,Printer,Electronics,Central,Online,6,8900,5,50730.0,40200,10530.0
+ORD-0117,2026-04-29,Printer,Electronics,West,Distributor,11,8900,10,88110.0,73700,14410.0
+ORD-0067,2026-04-29,Printer,Electronics,South,Online,1,8900,10,8010.0,6700,1310.0
+ORD-0167,2026-05-02,Printer,Electronics,North,Distributor,6,8900,15,45390.0,40200,5190.0
+ORD-0018,2026-05-03,Keyboard,Accessories,South,Online,11,1450,5,15152.5,9900,5252.5
+ORD-0068,2026-05-06,Keyboard,Accessories,West,Online,6,1450,10,7830.0,5400,2430.0
+ORD-0168,2026-05-09,Keyboard,Accessories,East,Distributor,11,1450,15,13557.5,9900,3657.5
+ORD-0118,2026-05-09,Keyboard,Accessories,North,Distributor,1,1450,15,1232.5,900,332.5
+ORD-0069,2026-05-13,Tablet,Electronics,North,Retail Store,11,18500,10,183150.0,154000,29150.0
+ORD-0019,2026-05-13,Tablet,Electronics,West,Retail Store,1,18500,10,16650.0,14000,2650.0
+ORD-0119,2026-05-16,Tablet,Electronics,East,Online,6,18500,15,94350.0,84000,10350.0
+ORD-0169,2026-05-16,Tablet,Electronics,North,Online,1,18500,0,18500.0,14000,4500.0
+ORD-0070,2026-05-20,USB Drive,Accessories,East,Retail Store,1,650,15,552.5,350,202.5
+ORD-0020,2026-05-20,USB Drive,Accessories,North,Retail Store,6,650,10,3510.0,2100,1410.0
+ORD-0120,2026-05-23,USB Drive,Accessories,North,Online,11,650,15,6077.5,3850,2227.5
+ORD-0170,2026-05-23,USB Drive,Accessories,East,Online,6,650,0,3900.0,2100,1800.0
+ORD-0071,2026-05-27,Laptop,Electronics,North,Distributor,6,52000,15,265200.0,234000,31200.0
+ORD-0021,2026-05-27,Laptop,Electronics,East,Distributor,11,52000,10,514800.0,429000,85800.0
+ORD-0121,2026-05-30,Laptop,Electronics,East,Retail Store,1,52000,0,52000.0,39000,13000.0
+ORD-0171,2026-05-30,Laptop,Electronics,Central,Retail Store,11,52000,0,572000.0,429000,143000.0
+ORD-0022,2026-06-03,Printer,Electronics,North,Distributor,1,8900,15,7565.0,6700,865.0
+ORD-0072,2026-06-03,Printer,Electronics,East,Distributor,11,8900,15,83215.0,73700,9515.0
+ORD-0122,2026-06-06,Printer,Electronics,Central,Distributor,6,8900,0,53400.0,40200,13200.0
+ORD-0172,2026-06-09,Printer,Electronics,South,Retail Store,1,8900,5,8455.0,6700,1755.0
+ORD-0023,2026-06-10,Keyboard,Accessories,East,Retail Store,6,1450,15,7395.0,5400,1995.0
+ORD-0073,2026-06-13,Keyboard,Accessories,Central,Online,1,1450,0,1450.0,900,550.0
+ORD-0123,2026-06-13,Keyboard,Accessories,South,Online,11,1450,0,15950.0,9900,6050.0
+ORD-0173,2026-06-16,Keyboard,Accessories,West,Distributor,6,1450,5,8265.0,5400,2865.0
+ORD-0024,2026-06-17,Tablet,Electronics,Central,Retail Store,11,18500,15,172975.0,154000,18975.0
+ORD-0124,2026-06-20,Tablet,Electronics,West,Online,1,18500,5,17575.0,14000,3575.0
+ORD-0074,2026-06-20,Tablet,Electronics,South,Online,6,18500,0,111000.0,84000,27000.0
+ORD-0174,2026-06-23,Tablet,Electronics,North,Distributor,11,18500,5,193325.0,154000,39325.0
+ORD-0025,2026-06-24,USB Drive,Accessories,South,Distributor,1,650,0,650.0,350,300.0
+ORD-0075,2026-06-27,USB Drive,Accessories,West,Retail Store,11,650,0,7150.0,3850,3300.0
+ORD-0125,2026-06-27,USB Drive,Accessories,North,Retail Store,6,650,5,3705.0,2100,1605.0
+ORD-0175,2026-06-30,USB Drive,Accessories,East,Online,1,650,10,585.0,350,235.0
+ORD-0026,2026-07-01,Laptop,Electronics,West,Distributor,6,52000,0,312000.0,234000,78000.0
+ORD-0126,2026-07-04,Laptop,Electronics,East,Retail Store,11,52000,5,543400.0,429000,114400.0
+ORD-0076,2026-07-04,Laptop,Electronics,North,Retail Store,1,52000,5,49400.0,39000,10400.0
+ORD-0176,2026-07-07,Laptop,Electronics,North,Online,6,52000,10,280800.0,234000,46800.0
+ORD-0027,2026-07-08,Printer,Electronics,North,Online,11,8900,0,97900.0,73700,24200.0
+ORD-0077,2026-07-11,Printer,Electronics,East,Distributor,6,8900,5,50730.0,40200,10530.0
+ORD-0127,2026-07-14,Printer,Electronics,North,Distributor,1,8900,10,8010.0,6700,1310.0
+ORD-0177,2026-07-14,Printer,Electronics,East,Distributor,11,8900,10,88110.0,73700,14410.0
+ORD-0028,2026-07-18,Keyboard,Accessories,East,Online,1,1450,5,1377.5,900,477.5
+ORD-0078,2026-07-18,Keyboard,Accessories,North,Online,11,1450,5,15152.5,9900,5252.5
+ORD-0178,2026-07-21,Keyboard,Accessories,Central,Distributor,1,1450,15,1232.5,900,332.5
+ORD-0128,2026-07-21,Keyboard,Accessories,East,Distributor,6,1450,10,7830.0,5400,2430.0
+ORD-0029,2026-07-25,Tablet,Electronics,North,Retail Store,6,18500,5,105450.0,84000,21450.0
+ORD-0079,2026-07-25,Tablet,Electronics,East,Retail Store,1,18500,10,16650.0,14000,2650.0
+ORD-0129,2026-07-28,Tablet,Electronics,Central,Online,11,18500,10,183150.0,154000,29150.0
+ORD-0179,2026-07-28,Tablet,Electronics,South,Online,6,18500,15,94350.0,84000,10350.0
+ORD-0080,2026-08-01,USB Drive,Accessories,Central,Retail Store,6,650,10,3510.0,2100,1410.0
+ORD-0030,2026-08-01,USB Drive,Accessories,East,Retail Store,11,650,5,6792.5,3850,2942.5
+ORD-0130,2026-08-04,USB Drive,Accessories,South,Online,1,650,15,552.5,350,202.5
+ORD-0180,2026-08-04,USB Drive,Accessories,West,Online,11,650,15,6077.5,3850,2227.5
+ORD-0031,2026-08-08,Laptop,Electronics,Central,Distributor,1,52000,10,46800.0,39000,7800.0
+ORD-0081,2026-08-08,Laptop,Electronics,South,Distributor,11,52000,10,514800.0,429000,85800.0
+ORD-0131,2026-08-11,Laptop,Electronics,West,Retail Store,6,52000,15,265200.0,234000,31200.0
+ORD-0032,2026-08-15,Printer,Electronics,South,Distributor,6,8900,10,48060.0,40200,7860.0
+ORD-0082,2026-08-18,Printer,Electronics,West,Distributor,1,8900,15,7565.0,6700,865.0
+ORD-0132,2026-08-18,Printer,Electronics,North,Retail Store,11,8900,15,83215.0,73700,9515.0
+ORD-0033,2026-08-22,Keyboard,Accessories,West,Online,11,1450,10,14355.0,9900,4455.0
+ORD-0083,2026-08-25,Keyboard,Accessories,North,Online,6,1450,15,7395.0,5400,1995.0
+ORD-0133,2026-08-25,Keyboard,Accessories,East,Online,1,1450,0,1450.0,900,550.0
+ORD-0034,2026-08-29,Tablet,Electronics,North,Retail Store,1,18500,15,15725.0,14000,1725.0
+ORD-0084,2026-09-01,Tablet,Electronics,East,Online,11,18500,15,172975.0,154000,18975.0
+ORD-0134,2026-09-01,Tablet,Electronics,North,Online,6,18500,0,111000.0,84000,27000.0
+ORD-0035,2026-09-05,USB Drive,Accessories,East,Distributor,6,650,15,3315.0,2100,1215.0
+ORD-0135,2026-09-08,USB Drive,Accessories,East,Retail Store,11,650,0,7150.0,3850,3300.0
+ORD-0085,2026-09-08,USB Drive,Accessories,North,Retail Store,1,650,0,650.0,350,300.0
+ORD-0036,2026-09-12,Laptop,Electronics,North,Distributor,11,52000,15,486200.0,429000,57200.0
+ORD-0086,2026-09-15,Laptop,Electronics,East,Retail Store,6,52000,0,312000.0,234000,78000.0
+ORD-0136,2026-09-18,Laptop,Electronics,Central,Retail Store,1,52000,5,49400.0,39000,10400.0
+ORD-0087,2026-09-22,Printer,Electronics,Central,Distributor,11,8900,0,97900.0,73700,24200.0
+ORD-0037,2026-09-22,Printer,Electronics,East,Online,1,8900,0,8900.0,6700,2200.0
+ORD-0137,2026-09-25,Printer,Electronics,South,Distributor,6,8900,5,50730.0,40200,10530.0
+ORD-0038,2026-09-29,Keyboard,Accessories,Central,Online,6,1450,0,8700.0,5400,3300.0
+ORD-0088,2026-09-29,Keyboard,Accessories,South,Distributor,1,1450,5,1377.5,900,477.5
+ORD-0138,2026-10-02,Keyboard,Accessories,West,Distributor,11,1450,5,15152.5,9900,5252.5
+ORD-0039,2026-10-06,Tablet,Electronics,South,Retail Store,11,18500,0,203500.0,154000,49500.0
+ORD-0089,2026-10-06,Tablet,Electronics,West,Retail Store,6,18500,5,105450.0,84000,21450.0
+ORD-0139,2026-10-09,Tablet,Electronics,North,Online,1,18500,10,16650.0,14000,2650.0
+ORD-0040,2026-10-13,USB Drive,Accessories,West,Retail Store,1,650,5,617.5,350,267.5
+ORD-0090,2026-10-13,USB Drive,Accessories,North,Retail Store,11,650,5,6792.5,3850,2942.5
+ORD-0140,2026-10-16,USB Drive,Accessories,East,Online,6,650,10,3510.0,2100,1410.0
+ORD-0041,2026-10-20,Laptop,Electronics,North,Distributor,6,52000,5,296400.0,234000,62400.0
+ORD-0141,2026-10-23,Laptop,Electronics,North,Retail Store,11,52000,10,514800.0,429000,85800.0
+ORD-0091,2026-10-23,Laptop,Electronics,East,Distributor,1,52000,10,46800.0,39000,7800.0
+ORD-0042,2026-10-27,Printer,Electronics,East,Distributor,11,8900,5,93005.0,73700,19305.0
+ORD-0142,2026-10-30,Printer,Electronics,East,Retail Store,1,8900,15,7565.0,6700,865.0
+ORD-0092,2026-10-30,Printer,Electronics,North,Distributor,6,8900,10,48060.0,40200,7860.0
+ORD-0043,2026-11-03,Keyboard,Accessories,North,Online,1,1450,10,1305.0,900,405.0
+ORD-0093,2026-11-06,Keyboard,Accessories,East,Online,11,1450,10,14355.0,9900,4455.0
+ORD-0143,2026-11-06,Keyboard,Accessories,Central,Distributor,6,1450,15,7395.0,5400,1995.0
+ORD-0044,2026-11-10,Tablet,Electronics,East,Online,6,18500,10,99900.0,84000,15900.0
+ORD-0144,2026-11-13,Tablet,Electronics,South,Online,11,18500,15,172975.0,154000,18975.0
+ORD-0094,2026-11-13,Tablet,Electronics,Central,Online,1,18500,15,15725.0,14000,1725.0
+ORD-0045,2026-11-17,USB Drive,Accessories,Central,Distributor,11,650,10,6435.0,3850,2585.0
+ORD-0095,2026-11-20,USB Drive,Accessories,South,Retail Store,6,650,15,3315.0,2100,1215.0
+ORD-0145,2026-11-23,USB Drive,Accessories,West,Retail Store,1,650,0,650.0,350,300.0
+ORD-0096,2026-11-27,Laptop,Electronics,West,Retail Store,11,52000,15,486200.0,429000,57200.0
+ORD-0046,2026-11-27,Laptop,Electronics,South,Distributor,1,52000,15,44200.0,39000,5200.0
+ORD-0146,2026-11-30,Laptop,Electronics,North,Retail Store,6,52000,0,312000.0,234000,78000.0
+ORD-0097,2026-12-04,Printer,Electronics,North,Distributor,1,8900,0,8900.0,6700,2200.0
+ORD-0047,2026-12-04,Printer,Electronics,West,Online,6,8900,15,45390.0,40200,5190.0
+ORD-0147,2026-12-07,Printer,Electronics,East,Distributor,11,8900,0,97900.0,73700,24200.0
+ORD-0048,2026-12-11,Keyboard,Accessories,North,Online,11,1450,15,13557.5,9900,3657.5
+ORD-0098,2026-12-11,Keyboard,Accessories,East,Distributor,6,1450,0,8700.0,5400,3300.0
+ORD-0148,2026-12-14,Keyboard,Accessories,North,Distributor,1,1450,5,1377.5,900,477.5
+ORD-0099,2026-12-18,Tablet,Electronics,North,Online,11,18500,0,203500.0,154000,49500.0
+ORD-0049,2026-12-18,Tablet,Electronics,East,Retail Store,1,18500,0,18500.0,14000,4500.0
+ORD-0149,2026-12-21,Tablet,Electronics,East,Online,6,18500,5,105450.0,84000,21450.0
+ORD-0050,2026-12-25,USB Drive,Accessories,North,Retail Store,6,650,0,3900.0,2100,1800.0
+ORD-0100,2026-12-28,USB Drive,Accessories,East,Retail Store,1,650,5,617.5,350,267.5
+ORD-0150,2026-12-28,USB Drive,Accessories,Central,Online,11,650,5,6792.5,3850,2942.5
