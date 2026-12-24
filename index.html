@@ -1,381 +1,304 @@
 
 <!DOCTYPE html>
-<html>
 <html lang="en">
 <head>
-  <title>Sales & Revenue Dashboard</title>
-  <style>
-    body {
-      font-family: Arial;
-      background: #f1f5f9;
-      padding: 30px;
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Sales & Revenue Dashboard</title>
+<title>Sales Revenue Dashboard</title>
 
-<!-- Chart.js -->
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
-<!-- PapaParse CSV Reader -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f7fb;
-    color: #17233c;
+    background: #f4f6fb;
+    padding: 25px;
+    color: #263248;
 }
 
-.container {
-    max-width: 1400px;
-    margin: auto;
-    padding: 30px;
+h1 {
+    margin-bottom: 8px;
+    color: #182b49;
 }
 
-header {
+.subtitle {
+    color: #777;
     margin-bottom: 25px;
 }
 
-header h1 {
-    font-size: 30px;
-    margin-bottom: 8px;
-}
-
-header p {
-    color: #718096;
-}
-
-/* FILTER SECTION */
-
 .filters {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
     gap: 15px;
     background: white;
     padding: 20px;
     border-radius: 12px;
     margin-bottom: 25px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 3px 12px #0000000c;
 }
 
-.filter label {
+.filter-group label {
     display: block;
-    font-size: 13px;
-    font-weight: bold;
     margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 13px;
 }
 
 select, input {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #dce3ef;
-    border-radius: 8px;
-    outline: none;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: white;
 }
 
 button {
-    background: #172f68;
+    background: #243e70;
     color: white;
     border: none;
-    padding: 12px 20px;
-    border-radius: 8px;
+    padding: 11px;
+    border-radius: 6px;
     cursor: pointer;
-    font-weight: bold;
 }
 
-/* KPI CARDS */
-
-.kpis {
+.kpi-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
     gap: 18px;
     margin-bottom: 25px;
 }
 
 .kpi {
     background: white;
-    padding: 25px;
+    padding: 22px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 3px 12px #0000000c;
 }
 
 .kpi h3 {
-    font-size: 15px;
-    color: #718096;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 12px;
 }
 
-.kpi h2 {
-    font-size: 26px;
-    color: #3767e8;
-    margin-top: 15px;
+.kpi p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #243e70;
 }
-
-/* CHART SECTION */
 
 .charts {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
 }
 
-.chart-card {
+.chart-box {
     background: white;
     padding: 22px;
     border-radius: 12px;
-    min-height: 350px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    min-width: 0;
+    box-shadow: 0 3px 12px #0000000c;
 }
 
-.chart-card h2 {
+.chart-box h2 {
     font-size: 18px;
-    margin-bottom: 8px;
-}
-
-.chart-card p {
-    color: #718096;
-    font-size: 13px;
     margin-bottom: 20px;
 }
 
-.chart-box {
-    height: 260px;
+.chart-area {
     position: relative;
+    height: 350px;
+    width: 100%;
 }
 
-footer {
-    text-align: center;
-    margin-top: 25px;
-    color: #718096;
-    font-size: 12px;
+#status {
+    margin-bottom: 15px;
+    color: #243e70;
+    font-size: 14px;
 }
 
-@media(max-width: 900px) {
-    .kpis {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .filters {
-        grid-template-columns: repeat(2, 1fr);
-}
-    h1 { color: #1e293b; }
-    .cards {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-}
-
-@media(max-width: 600px) {
+@media(max-width: 750px) {
     .charts {
         grid-template-columns: 1fr;
-}
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 12px;
-      flex: 1;
-      min-width: 180px;
-      box-shadow: 0 2px 8px #ddd;
-
-    .container {
-        padding: 15px;
     }
 
-    .kpis {
-        grid-template-columns: 1fr 1fr;
-}
-    .card h2 { color: #2563eb; }
-  </style>
+    body {
+        padding: 12px;
+    }
 }
 </style>
 </head>
 
 <body>
-  <h1>Sales & Revenue Dashboard</h1>
-  <p>Business Performance Overview</p>
 
-  <div class="cards">
-    <div class="card">
-      <h3>Total Sales</h3>
-      <h2>₹1,50,000</h2>
-<div class="container">
+<h1>Sales Revenue Dashboard</h1>
+<p class="subtitle">Sales Performance Analysis</p>
 
-<header>
-    <h1>Sales & Revenue Dashboard</h1>
-    <p>Business Performance Overview</p>
-</header>
+<p id="status">Loading CSV data...</p>
 
 <!-- FILTERS -->
 
-<section class="filters">
+<div class="filters">
 
-    <div class="filter">
+    <div class="filter-group">
         <label>Region</label>
         <select id="region">
             <option value="">All Regions</option>
         </select>
     </div>
 
-    <div class="filter">
-        <label>Product Name</label>
-        <select id="product">
-            <option value="">All Products</option>
-        </select>
-    </div>
-
-    <div class="filter">
+    <div class="filter-group">
         <label>Category</label>
         <select id="category">
             <option value="">All Categories</option>
         </select>
     </div>
 
-    <div class="filter">
+    <div class="filter-group">
+        <label>Product Name</label>
+        <select id="product">
+            <option value="">All Products</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
         <label>Sales Channel</label>
         <select id="channel">
             <option value="">All Channels</option>
         </select>
     </div>
 
-    <div class="filter">
+    <div class="filter-group">
         <label>From Date</label>
-        <input type="date" id="from">
+        <input type="date" id="fromDate">
     </div>
 
-    <div class="filter">
+    <div class="filter-group">
         <label>To Date</label>
-        <input type="date" id="to">
+        <input type="date" id="toDate">
     </div>
 
-    <button onclick="resetFilters()">
-        Reset Filters
-    </button>
+    <div class="filter-group">
+        <label>Reset Filters</label>
+        <button onclick="resetFilters()">Reset All</button>
+    </div>
 
-</section>
+</div>
 
 <!-- KPI CARDS -->
 
-<section class="kpis">
+<div class="kpi-container">
 
     <div class="kpi">
-        <h3>Total Revenue</h3>
-        <h2 id="revenue">₹0</h2>
-    </div>
-
-    <div class="kpi">
-        <h3>Total Profit</h3>
-        <h2 id="profit">₹0</h2>
+        <h3>Total Sales Revenue</h3>
+        <p id="totalSales">₹0</p>
     </div>
 
     <div class="kpi">
         <h3>Total Quantity</h3>
-        <h2 id="quantity">0</h2>
+        <p id="totalQuantity">0</p>
     </div>
 
     <div class="kpi">
-        <h3>Total Orders</h3>
-        <h2 id="orders">0</h2>
+        <h3>Total Cost</h3>
+        <p id="totalCost">₹0</p>
     </div>
 
-</section>
+    <div class="kpi">
+        <h3>Total Profit</h3>
+        <p id="totalProfit">₹0</p>
+    </div>
+
+</div>
 
 <!-- CHARTS -->
 
-<section class="charts">
+<div class="charts">
 
-    <div class="chart-card">
-        <h2>Product-wise Sales</h2>
-        <p>Total sales revenue by product</p>
-        <div class="chart-box">
-            <canvas id="productChart"></canvas>
-        </div>
-</div>
-    <div class="card">
-      <h3>Total Revenue</h3>
-      <h2>₹2,50,000</h2>
-
-    <div class="chart-card">
-        <h2>Monthly Revenue Trend</h2>
-        <p>Monthly sales revenue analysis</p>
-        <div class="chart-box">
-            <canvas id="monthlyChart"></canvas>
-        </div>
-</div>
-    <div class="card">
-      <h3>Total Profit</h3>
-      <h2>₹75,000</h2>
-
-    <div class="chart-card">
-        <h2>Region-wise Sales</h2>
-        <p>Revenue contribution by region</p>
-        <div class="chart-box">
-            <canvas id="regionChart"></canvas>
-        </div>
-</div>
-    <div class="card">
-      <h3>Orders</h3>
-      <h2>250</h2>
-
-    <div class="chart-card">
-        <h2>Category-wise Quantity</h2>
-        <p>Total quantity sold by category</p>
-        <div class="chart-box">
+    <div class="chart-box">
+        <h2>Category-wise Sales Chart</h2>
+        <div class="chart-area">
             <canvas id="categoryChart"></canvas>
         </div>
-</div>
-  </div>
+    </div>
 
-</section>
-
-<footer>
-    Sales & Revenue Dashboard | Interactive Business Analytics
-</footer>
+    <div class="chart-box">
+        <h2>Product-wise Sales Bar Chart</h2>
+        <div class="chart-area">
+            <canvas id="barChart"></canvas>
+        </div>
+    </div>
 
 </div>
 
 <script>
 
-// LOAD CSV DATA
+let salesData = [];
+let categoryChartInstance = null;
+let barChartInstance = null;
 
-let rows = [];
-let charts = {};
+
+// LOAD CSV FILE
 
 Papa.parse("sales_revenue_dashboard_dataset.csv", {
+
     download: true,
     header: true,
-    dynamicTyping: true,
+    skipEmptyLines: true,
 
     complete: function(results) {
 
-        rows = results.data.filter(r => r["Order ID"]);
+        salesData = results.data.map(row => {
+
+            let clean = {};
+
+            Object.keys(row).forEach(key => {
+                clean[key.trim()] =
+                    typeof row[key] === "string"
+                    ? row[key].trim()
+                    : row[key];
+            });
+
+            return clean;
+
+        }).filter(row =>
+            row["Order ID"] &&
+            row["Product Name"] &&
+            row["Category"]
+        );
+
+        if (salesData.length === 0) {
+            document.getElementById("status").textContent =
+                "No valid records found in CSV.";
+            return;
+        }
+
+        document.getElementById("status").textContent =
+            "CSV Loaded Successfully - " +
+            salesData.length + " Records";
 
         loadFilters();
         updateDashboard();
-
     },
 
     error: function(error) {
-        alert("Dataset loading failed. Check CSV file name and GitHub upload.");
+
+        document.getElementById("status").textContent =
+            "CSV file failed to load. Check the file name and location.";
+
         console.error(error);
     }
+
 });
-
-
-// FORMAT VALUES
-
-function money(value) {
-    return new Intl.NumberFormat("en-IN", {
-        style: "currency",
-        currency: "INR",
-        maximumFractionDigits: 0
-    }).format(value);
-}
 
 
 // LOAD FILTER OPTIONS
@@ -384,21 +307,24 @@ function loadFilters() {
 
     const filters = {
         region: "Region",
-        product: "Product Name",
         category: "Category",
+        product: "Product Name",
         channel: "Sales Channel"
     };
 
     Object.keys(filters).forEach(id => {
 
-        const select = document.getElementById(id);
         const column = filters[id];
 
-       const values = [
-    ...new Set(
-        rows.map(r => String(r[column] || "").trim()).filter(v => v !== "")
-    )
-].sort();
+        const select = document.getElementById(id);
+
+        const values = [
+            ...new Set(
+                salesData
+                .map(row => row[column])
+                .filter(value => value)
+            )
+        ].sort();
 
         values.forEach(value => {
 
@@ -420,27 +346,31 @@ function loadFilters() {
 
 function getFilteredData() {
 
-    return rows.filter(r => {
+    const region = document.getElementById("region").value;
+    const category = document.getElementById("category").value;
+    const product = document.getElementById("product").value;
+    const channel = document.getElementById("channel").value;
+
+    const fromDate = document.getElementById("fromDate").value;
+    const toDate = document.getElementById("toDate").value;
+
+    return salesData.filter(row => {
+
+        const date = row["Date"];
 
         return (
 
-            (!region.value ||
-                r["Region"] == region.value) &&
+            (!region || row["Region"] === region) &&
 
-            (!product.value ||
-                r["Product Name"] == product.value) &&
+            (!category || row["Category"] === category) &&
 
-            (!category.value ||
-                r["Category"] == category.value) &&
+            (!product || row["Product Name"] === product) &&
 
-            (!channel.value ||
-                r["Sales Channel"] == channel.value) &&
+            (!channel || row["Sales Channel"] === channel) &&
 
-            (!from.value ||
-                r["Date"] >= from.value) &&
+            (!fromDate || date >= fromDate) &&
 
-            (!to.value ||
-                r["Date"] <= to.value)
+            (!toDate || date <= toDate)
 
         );
 
@@ -449,259 +379,268 @@ function getFilteredData() {
 }
 
 
-// GROUP DATA
-
-function groupData(data, column, valueColumn) {
-
-    let result = {};
-
-    data.forEach(r => {
-
-        const key = r[column];
-
-        result[key] = (result[key] || 0) +
-                      Number(r[valueColumn] || 0);
-
-    });
-
-    return result;
-
-}
-
-
 // UPDATE DASHBOARD
 
 function updateDashboard() {
 
-    const data = getFilteredData();
+    const filteredData = getFilteredData();
 
-    // KPI CALCULATIONS
+    updateKPI(filteredData);
 
-    const totalRevenue = data.reduce(
-        (sum, r) => sum + Number(r["Sales Revenue (INR)"] || 0), 0
-    );
+    loadCategoryChart(filteredData);
 
-    const totalProfit = data.reduce(
-        (sum, r) => sum + Number(r["Profit (INR)"] || 0), 0
-    );
-
-    const totalQuantity = data.reduce(
-        (sum, r) => sum + Number(r["Quantity"] || 0), 0
-    );
-
-    const totalOrders = new Set(
-        data.map(r => r["Order ID"])
-    ).size;
-
-
-    document.getElementById("revenue").textContent =
-        money(totalRevenue);
-
-    document.getElementById("profit").textContent =
-        money(totalProfit);
-
-    document.getElementById("quantity").textContent =
-        totalQuantity.toLocaleString("en-IN");
-
-    document.getElementById("orders").textContent =
-        totalOrders.toLocaleString("en-IN");
-
-
-    // PRODUCT-WISE SALES
-
-    const productData = groupData(
-        data,
-        "Product Name",
-        "Sales Revenue (INR)"
-    );
-
-    const productLabels = Object.keys(productData);
-
-    createChart(
-        "productChart",
-        "bar",
-        productLabels,
-        [{
-            label: "Sales Revenue",
-            data: productLabels.map(k => productData[k]),
-            backgroundColor: "#4778ed",
-            borderRadius: 6
-        }],
-        true
-    );
-
-
-    // MONTHLY REVENUE
-
-    const monthlyData = {};
-
-    data.forEach(r => {
-
-        const month = String(r["Date"]).slice(0, 7);
-
-        monthlyData[month] =
-            (monthlyData[month] || 0) +
-            Number(r["Sales Revenue (INR)"] || 0);
-
-    });
-
-    const months = Object.keys(monthlyData).sort();
-
-    const monthLabels = months.map(m => {
-
-        return new Date(m + "-01T00:00:00")
-            .toLocaleString("en-IN", {
-                month: "short",
-                year: "2-digit"
-            });
-
-    });
-
-    createChart(
-        "monthlyChart",
-        "line",
-        monthLabels,
-        [{
-            label: "Monthly Revenue",
-            data: months.map(m => monthlyData[m]),
-            borderColor: "#4778ed",
-            backgroundColor: "rgba(71,120,237,0.15)",
-            fill: true,
-            tension: 0.4
-        }]
-    );
-
-
-    // REGION-WISE SALES
-
-    const regionData = groupData(
-        data,
-        "Region",
-        "Sales Revenue (INR)"
-    );
-
-    const regionLabels = Object.keys(regionData);
-
-    createChart(
-        "regionChart",
-        "pie",
-        regionLabels,
-        [{
-            label: "Revenue",
-            data: regionLabels.map(k => regionData[k]),
-            backgroundColor: [
-                "#4778ed",
-                "#19a88a",
-                "#f2b84b",
-                "#8b6ce0",
-                "#ef8065"
-            ]
-        }]
-    );
-
-
-    // CATEGORY-WISE QUANTITY
-
-    const categoryData = groupData(
-        data,
-        "Category",
-        "Quantity"
-    );
-
-    const categoryLabels = Object.keys(categoryData);
-
-    createChart(
-        "categoryChart",
-        "bar",
-        categoryLabels,
-        [{
-            label: "Quantity Sold",
-            data: categoryLabels.map(k => categoryData[k]),
-            backgroundColor: [
-                "#19a88a",
-                "#8b6ce0"
-            ],
-            borderRadius: 6
-        }]
-    );
+    loadBarChart(filteredData);
 
 }
 
 
-// CREATE CHARTS
+// KPI CALCULATIONS
 
-function createChart(id, type, labels, datasets, horizontal = false) {
+function updateKPI(data) {
 
-    if (charts[id]) {
-        charts[id].destroy();
+    const sales = data.reduce(
+        (sum, row) =>
+            sum + (Number(row["Sales Revenue (INR)"]) || 0),
+        0
+    );
+
+    const quantity = data.reduce(
+        (sum, row) =>
+            sum + (Number(row["Quantity"]) || 0),
+        0
+    );
+
+    const cost = data.reduce(
+        (sum, row) =>
+            sum + (Number(row["Total Cost (INR)"]) || 0),
+        0
+    );
+
+    const profit = data.reduce(
+        (sum, row) =>
+            sum + (Number(row["Profit (INR)"]) || 0),
+        0
+    );
+
+    document.getElementById("totalSales").textContent =
+        formatCurrency(sales);
+
+    document.getElementById("totalQuantity").textContent =
+        quantity.toLocaleString("en-IN");
+
+    document.getElementById("totalCost").textContent =
+        formatCurrency(cost);
+
+    document.getElementById("totalProfit").textContent =
+        formatCurrency(profit);
+
+}
+
+
+// CURRENCY FORMAT
+
+function formatCurrency(value) {
+
+    return "₹" + value.toLocaleString("en-IN", {
+        maximumFractionDigits: 2
+    });
+
+}
+
+
+// CATEGORY CHART
+
+function loadCategoryChart(data) {
+
+    const categoryTotals = {};
+
+    data.forEach(row => {
+
+        const category = row["Category"];
+
+        const sales =
+            Number(row["Sales Revenue (INR)"]) || 0;
+
+        if (category) {
+
+            categoryTotals[category] =
+                (categoryTotals[category] || 0) + sales;
+
+        }
+
+    });
+
+    const labels = Object.keys(categoryTotals);
+    const values = Object.values(categoryTotals);
+
+    const ctx = document
+        .getElementById("categoryChart")
+        .getContext("2d");
+
+    if (categoryChartInstance) {
+        categoryChartInstance.destroy();
     }
 
-    charts[id] = new Chart(
-        document.getElementById(id),
-        {
-            type: type,
+    categoryChartInstance = new Chart(ctx, {
 
-            data: {
-                labels: labels,
-                datasets: datasets
-            },
+        type: "bar",
 
-            options: {
+        data: {
 
-                responsive: true,
-                maintainAspectRatio: false,
+            labels: labels,
 
-                indexAxis: horizontal ? "y" : "x",
+            datasets: [{
 
-                plugins: {
+                label: "Sales Revenue (₹)",
 
-                    legend: {
-                        display: type === "pie",
-                        position: "bottom"
-                    },
+                data: values,
 
-                    tooltip: {
+                backgroundColor: [
+                    "#4e79a7",
+                    "#f28e2b",
+                    "#59a14f",
+                    "#e15759"
+                ],
 
-                        callbacks: {
+                borderRadius: 7
 
-                            label: function(context) {
+            }]
 
-                                if (type === "pie") {
-                                    return context.label + ": " +
-                                           money(context.raw);
-                                }
+        },
 
-                                return money(context.raw);
+        options: {
 
-                            }
+            responsive: true,
+            maintainAspectRatio: false,
 
-                        }
+            plugins: {
 
-                    }
-
+                legend: {
+                    display: false
                 },
 
-                scales: type === "pie" ? {} : {
-
-                    x: {
-                        grid: {
-                            display: false
-                        }
-                    },
-
-                    y: {
-                        beginAtZero: true,
-                        grid: {
-                            color: "#edf1f7"
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            return formatCurrency(context.raw);
                         }
                     }
+                }
 
+            },
+
+            scales: {
+
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        callback: value =>
+                            "₹" + value.toLocaleString("en-IN")
+                    }
                 }
 
             }
 
         }
-    );
+
+    });
+
+}
+
+
+// PRODUCT-WISE BAR CHART
+
+function loadBarChart(data) {
+
+    const productTotals = {};
+
+    data.forEach(row => {
+
+        const product = row["Product Name"];
+
+        const sales =
+            Number(row["Sales Revenue (INR)"]) || 0;
+
+        if (product) {
+
+            productTotals[product] =
+                (productTotals[product] || 0) + sales;
+
+        }
+
+    });
+
+    const labels = Object.keys(productTotals);
+    const values = Object.values(productTotals);
+
+    const ctx = document
+        .getElementById("barChart")
+        .getContext("2d");
+
+    if (barChartInstance) {
+        barChartInstance.destroy();
+    }
+
+    barChartInstance = new Chart(ctx, {
+
+        type: "bar",
+
+        data: {
+
+            labels: labels,
+
+            datasets: [{
+
+                label: "Product-wise Sales Revenue (₹)",
+
+                data: values,
+
+                backgroundColor: "#243e70",
+
+                borderRadius: 7
+
+            }]
+
+        },
+
+        options: {
+
+            indexAxis: "y",
+
+            responsive: true,
+            maintainAspectRatio: false,
+
+            plugins: {
+
+                legend: {
+                    display: false
+                },
+
+                tooltip: {
+                    callbacks: {
+                        label: function(context) {
+                            return formatCurrency(context.raw);
+                        }
+                    }
+                }
+
+            },
+
+            scales: {
+
+                x: {
+                    beginAtZero: true,
+                    ticks: {
+                        callback: value =>
+                            "₹" + value.toLocaleString("en-IN")
+                    }
+                }
+
+            }
+
+        }
+
+    });
 
 }
 
@@ -711,11 +650,12 @@ function createChart(id, type, labels, datasets, horizontal = false) {
 function resetFilters() {
 
     document.getElementById("region").value = "";
-    document.getElementById("product").value = "";
     document.getElementById("category").value = "";
+    document.getElementById("product").value = "";
     document.getElementById("channel").value = "";
-    document.getElementById("from").value = "";
-    document.getElementById("to").value = "";
+
+    document.getElementById("fromDate").value = "";
+    document.getElementById("toDate").value = "";
 
     updateDashboard();
 
@@ -726,11 +666,11 @@ function resetFilters() {
 
 [
     "region",
-    "product",
     "category",
+    "product",
     "channel",
-    "from",
-    "to"
+    "fromDate",
+    "toDate"
 ].forEach(id => {
 
     document.getElementById(id).addEventListener(
@@ -744,5 +684,3 @@ function resetFilters() {
 
 </body>
 </html>
-
-
